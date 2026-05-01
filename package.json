@@ -1,0 +1,25 @@
+{
+  "name": "typescript-vite-react-antd-use-context-selector-array-selector-demo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host --open",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "antd": "^6.3.7",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "use-context-selector": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.39",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "~5.9.3",
+    "vite": "^5.4.21"
+  }
+}
